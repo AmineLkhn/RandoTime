@@ -85,5 +85,4 @@ rondotime/
 │    
 ├── README.md
 └── .gitignore
-└── .gitignore
 ```
