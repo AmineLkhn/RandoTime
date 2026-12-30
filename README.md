@@ -54,5 +54,39 @@ Only use stable, production-ready releases. Avoid alpha, beta, experimental, and
 | ORM | Prisma |
 | Database | MySQL |
 | Architecture | Modular Monolith |
+
+## Structure [ Planing | On ]
+
+rondotime/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/    # Reusable UI components
+│   │   ├── pages/         # Application pages
+│   │   ├── layouts/       # Shared page layouts
+│   │   ├── services/      # Backend API communication
+│   │   ├── hooks/         # Reusable React logic
+│   │   ├── types/         # TypeScript types
+│   │   ├── assets/        # Images and other static assets
+│   │   └── main.tsx       # Frontend entry point
+│   │
+│   └── package.json
+│
+├── backend/
+│   ├── src/
+│   │   ├── modules/       # Application features
+│   │   ├── common/        # Shared backend code
+│   │   ├── prisma/        # Prisma service
+│   │   └── main.ts        # Backend entry point
+│   │
+│   ├── prisma/
+│   │   ├── schema.prisma  # Database structure
+│   │   └── migrations/    # Database migration history
+│   │
+│   └── package.json
+│
+├── README.md
+└── .gitignore
+
 | API | REST API |
 | Versions | Latest Stable Releases |
