@@ -58,6 +58,7 @@ Only use stable, production-ready releases. Avoid alpha, beta, experimental, and
 | Versions | Latest Stable Releases |
 
 ## Planning > Structure [ON]
+
 ```
 rondotime/
 │
