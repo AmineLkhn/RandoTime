@@ -56,7 +56,7 @@ Only use stable, production-ready releases. Avoid alpha, beta, experimental, and
 | Architecture | Modular Monolith |
 
 ## Structure [ Planing | On ]
-
+```
 rondotime/
 │
 ├── frontend/
@@ -87,6 +87,6 @@ rondotime/
 │
 ├── README.md
 └── .gitignore
-
+```
 | API | REST API |
 | Versions | Latest Stable Releases |
