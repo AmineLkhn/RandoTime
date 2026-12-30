@@ -62,17 +62,15 @@ Only use stable, production-ready releases. Avoid alpha, beta, experimental, and
 rondotime/
 │
 ├── frontend/
-│   ├── src/
-│   │   ├── components/    # Reusable UI components
-│   │   ├── pages/         # Application pages
-│   │   ├── layouts/       # Shared page layouts
-│   │   ├── services/      # Backend API communication
-│   │   ├── hooks/         # Reusable React logic
-│   │   ├── types/         # TypeScript types
-│   │   ├── assets/        # Images and other static assets
-│   │   └── main.tsx       # Frontend entry point
-│   │
-│   └── package.json
+│   └── src/
+│       ├── components/    # Reusable UI components
+│       ├── pages/         # Application pages
+│       ├── layouts/       # Shared page layouts
+│       ├── services/      # Backend API communication
+│       ├── hooks/         # Reusable React logic
+│       ├── types/         # TypeScript types
+│       ├── assets/        # Images and other static assets
+│       └── main.tsx       # Frontend entry point  
 │
 ├── backend/
 │   ├── src/
@@ -81,12 +79,11 @@ rondotime/
 │   │   ├── prisma/        # Prisma service
 │   │   └── main.ts        # Backend entry point
 │   │
-│   ├── prisma/
-│   │   ├── schema.prisma  # Database structure
-│   │   └── migrations/    # Database migration history
-│   │
-│   └── package.json
-│
+│   └── prisma/
+│       ├── schema.prisma  # Database structure
+│       └── migrations/    # Database migration history
+│    
 ├── README.md
+└── .gitignore
 └── .gitignore
 ```
