@@ -55,8 +55,9 @@ Only use stable, production-ready releases. Avoid alpha, beta, experimental, and
 | Database | MySQL |
 | Architecture | Modular Monolith |
 
-## Structure [ Planing | On ]
 ```
+## Structure [ Planing | On ]
+
 rondotime/
 │
 ├── frontend/
