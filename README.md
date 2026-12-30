@@ -57,8 +57,7 @@ Only use stable, production-ready releases. Avoid alpha, beta, experimental, and
 | API | REST API |
 | Versions | Latest Stable Releases |
 
-## Planning > Structure [ON]
-
+## Project Directory Structure
 ```
 rondotime/
 │
