@@ -54,10 +54,11 @@ Only use stable, production-ready releases. Avoid alpha, beta, experimental, and
 | ORM | Prisma |
 | Database | MySQL |
 | Architecture | Modular Monolith |
+| API | REST API |
+| Versions | Latest Stable Releases |
 
+## Planning > Structure [ON]
 ```
-## Structure [ Planing | On ]
-
 rondotime/
 │
 ├── frontend/
@@ -89,5 +90,3 @@ rondotime/
 ├── README.md
 └── .gitignore
 ```
-| API | REST API |
-| Versions | Latest Stable Releases |
